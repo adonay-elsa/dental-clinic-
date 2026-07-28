@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <circle cx="60" cy="45" r="30" fill="#0077B6" opacity="0.15"/>
+  <circle cx="60" cy="45" r="22" fill="#00B4D8" opacity="0.25"/>
+  <circle cx="60" cy="45" r="15" fill="#0077B6" opacity="0.2"/>
+  <text x="60" y="52" font-family="Inter, sans-serif" font-size="28" font-weight="700" fill="#0077B6" text-anchor="middle">PD</text>
+  <rect x="25" y="80" width="70" height="4" rx="2" fill="#0077B6" opacity="0.3"/>
+  <rect x="35" y="90" width="50" height="3" rx="1.5" fill="#00B4D8" opacity="0.3"/>
+</svg>
